@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pymorphy3
+openpyxl
+python-multipart
+httpx
+pytest
